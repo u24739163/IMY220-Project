@@ -1,0 +1,114 @@
+[{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf754"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf740"
+  },
+  "filename": "index.html",
+  "content": "<!DOCTYPE html><html><head><title>Portfolio</title></head><body><h1>My Portfolio</h1></body></html>",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.640Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "size": 120,
+  "type": "text/plain",
+  "is_uploaded": false
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf755"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf740"
+  },
+  "filename": "styles.css",
+  "content": "body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.681Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "size": 65,
+  "type": "text/plain",
+  "is_uploaded": false
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf756"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf742"
+  },
+  "filename": "server.js",
+  "content": "const express = require('express'); const app = express(); app.listen(3000);",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.722Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "size": 75,
+  "type": "text/plain",
+  "is_uploaded": false
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf757"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf742"
+  },
+  "filename": "package.json",
+  "content": "{\"name\": \"api-server\", \"version\": \"1.0.0\", \"dependencies\": {\"express\": \"^4.18.0\"}}",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.764Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "size": 95,
+  "type": "text/plain",
+  "is_uploaded": false
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf758"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf744"
+  },
+  "filename": "App.js",
+  "content": "import React from 'react'; import { NavigationContainer } from '@react-navigation/native';",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.804Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "size": 85,
+  "type": "text/plain",
+  "is_uploaded": false
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf759"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf746"
+  },
+  "filename": "main.py",
+  "content": "import pandas as pd\nimport matplotlib.pyplot as plt\n\ndef analyze_data():\n    pass",
+  "last_modified": {
+    "$date": "2025-10-30T20:28:24.843Z"
+  },
+  "last_modified_by": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "size": 90,
+  "type": "text/plain",
+  "is_uploaded": false
+}]

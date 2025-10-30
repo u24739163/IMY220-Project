@@ -1,0 +1,225 @@
+[{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf741"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf740"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:23.487Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf743"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf742"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:23.564Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf745"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf744"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:23.645Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf747"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf746"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:23.728Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf749"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf748"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:23.808Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74b"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf74a"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:24.023Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74d"
+  },
+  "project_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74c"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:24.228Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74f"
+  },
+  "project_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74e"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73d"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:24.306Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf751"
+  },
+  "project_id": {
+    "$oid": "6903ca68c6a2b6fe663cf750"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73e"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:24.386Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf753"
+  },
+  "project_id": {
+    "$oid": "6903ca68c6a2b6fe663cf752"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73f"
+  },
+  "role": "owner",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:24.536Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf766"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf740"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "role": "collaborator",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:26.592Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf767"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf742"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "role": "collaborator",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:26.797Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf768"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf744"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "role": "collaborator",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:27.003Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf769"
+  },
+  "project_id": {
+    "$oid": "6903ca67c6a2b6fe663cf748"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "role": "collaborator",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:27.209Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76a"
+  },
+  "project_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74c"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "role": "collaborator",
+  "joined_at": {
+    "$date": "2025-10-30T20:28:27.414Z"
+  }
+}]
