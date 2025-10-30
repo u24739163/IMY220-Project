@@ -1,0 +1,324 @@
+[{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76b"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.456Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76c"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.554Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:27.554Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76d"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.594Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76e"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.670Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:27.670Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf76f"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.722Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf770"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.798Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:27.798Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf771"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.837Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6bc6a2b6fe663cf772"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:27.967Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:27.967Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf773"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.007Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf774"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.083Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:28.083Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf775"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.121Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:29:11.071Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf776"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.196Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:28.196Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf777"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73d"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.237Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf778"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73d"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.314Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:28.314Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf779"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73e"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73f"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.442Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6cc6a2b6fe663cf77a"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73e"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73f"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:28:28.651Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:28:28.651Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca97a763ef69fbb8baef"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "friend_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "status": "accepted",
+  "created_at": {
+    "$date": "2025-10-30T20:29:11.105Z"
+  },
+  "accepted_at": {
+    "$date": "2025-10-30T20:29:11.105Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903cabba763ef69fbb8baf0"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:29:47.000Z"
+  },
+  "accepted_at": null
+},
+{
+  "_id": {
+    "$oid": "6903cac0a763ef69fbb8baf1"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "friend_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "status": "pending",
+  "created_at": {
+    "$date": "2025-10-30T20:29:52.344Z"
+  },
+  "accepted_at": null
+}]

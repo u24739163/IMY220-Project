@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "6903ca69c6a2b6fe663cf75b"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca68c6a2b6fe663cf75a"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:25.153Z"
+  },
+  "visibility": "global",
+  "message": "Initial project setup with React and component structure",
+  "version": null
+},
+{
+  "_id": {
+    "$oid": "6903ca69c6a2b6fe663cf75d"
+  },
+  "user_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca69c6a2b6fe663cf75c"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:25.462Z"
+  },
+  "visibility": "global",
+  "message": "Added responsive design and portfolio sections",
+  "version": null
+},
+{
+  "_id": {
+    "$oid": "6903ca69c6a2b6fe663cf75f"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca69c6a2b6fe663cf75e"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:25.770Z"
+  },
+  "visibility": "global",
+  "message": "Implemented Express server setup and basic API routing structure",
+  "version": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf761"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca69c6a2b6fe663cf760"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:26.034Z"
+  },
+  "visibility": "global",
+  "message": "Added authentication middleware and user routes",
+  "version": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf763"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf762"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:26.218Z"
+  },
+  "visibility": "global",
+  "message": "Initial React Native app setup with navigation",
+  "version": null
+},
+{
+  "_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf765"
+  },
+  "user_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "type": "checkin",
+  "related_id": {
+    "$oid": "6903ca6ac6a2b6fe663cf764"
+  },
+  "timestamp": {
+    "$date": "2025-10-30T20:28:26.386Z"
+  },
+  "visibility": "global",
+  "message": "Data processing pipeline implementation completed",
+  "version": null
+}]

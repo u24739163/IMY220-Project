@@ -1,0 +1,280 @@
+[{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf740"
+  },
+  "name": "React Portfolio Website",
+  "description": "A personal portfolio website built with React and modern web technologies.",
+  "type": "Web Development",
+  "tags": [
+    "React",
+    "Bootstrap",
+    "JavaScript",
+    "CSS"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.447Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:25.358Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf742"
+  },
+  "name": "Node.js API Server",
+  "description": "RESTful API server built with Express.js and MongoDB for e-commerce platform.",
+  "type": "Backend",
+  "tags": [
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "REST API"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.525Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:25.989Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf744"
+  },
+  "name": "Mobile Shopping App",
+  "description": "Cross-platform mobile application for online shopping with React Native.",
+  "type": "Mobile Development",
+  "tags": [
+    "React Native",
+    "Redux",
+    "JavaScript",
+    "Mobile"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.603Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:26.180Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf746"
+  },
+  "name": "Data Analytics Dashboard",
+  "description": "Interactive dashboard for business analytics using Python and D3.js.",
+  "type": "Data Science",
+  "tags": [
+    "Python",
+    "D3.js",
+    "Analytics",
+    "Visualization"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.684Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:26.321Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf748"
+  },
+  "name": "Task Management System",
+  "description": "Collaborative task management application with real-time updates.",
+  "type": "Web Development",
+  "tags": [
+    "Vue.js",
+    "Socket.io",
+    "PostgreSQL",
+    "Real-time"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.768Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:23.768Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf74a"
+  },
+  "name": "Machine Learning Model",
+  "description": "Predictive model for customer behavior analysis using scikit-learn.",
+  "type": "Machine Learning",
+  "tags": [
+    "Python",
+    "scikit-learn",
+    "Pandas",
+    "ML"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.920Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:23.920Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74c"
+  },
+  "name": "Game Development Project",
+  "description": "2D platformer game developed with Unity and C# scripting.",
+  "type": "Game Development",
+  "tags": [
+    "Unity",
+    "C#",
+    "Game Design",
+    "2D"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:24.127Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:24.127Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf74e"
+  },
+  "name": "Security Audit Tool",
+  "description": "Automated security scanning tool for web applications.",
+  "type": "Security",
+  "tags": [
+    "Python",
+    "Security",
+    "Web Scraping",
+    "Automation"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73d"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:24.267Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:24.267Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf750"
+  },
+  "name": "Cloud Infrastructure Setup",
+  "description": "Automated deployment pipeline using Docker and Kubernetes.",
+  "type": "DevOps",
+  "tags": [
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "AWS"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73e"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:24.344Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:24.344Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+},
+{
+  "_id": {
+    "$oid": "6903ca68c6a2b6fe663cf752"
+  },
+  "name": "Social Media Analytics",
+  "description": "Social media sentiment analysis tool using NLP techniques.",
+  "type": "Data Science",
+  "tags": [
+    "Python",
+    "NLP",
+    "Social Media",
+    "Sentiment Analysis"
+  ],
+  "version": "1.0.0",
+  "created_by": {
+    "$oid": "6903ca67c6a2b6fe663cf73f"
+  },
+  "created_at": {
+    "$date": "2025-10-30T20:28:24.424Z"
+  },
+  "last_updated": {
+    "$date": "2025-10-30T20:28:24.424Z"
+  },
+  "project_image": "/assets/images/imagePlaceholder.jpg",
+  "is_checked_out": false,
+  "checked_out_by": null,
+  "checked_out_at": null
+}]

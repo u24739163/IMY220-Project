@@ -1,0 +1,160 @@
+[{
+  "_id": {
+    "$oid": "6903ca66c6a2b6fe663cf736"
+  },
+  "username": "Salty",
+  "email": "salty@gmail.com",
+  "password": "password123!",
+  "bio": "Full-stack developer passionate about creating innovative web applications.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:22.972Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:22.972Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf737"
+  },
+  "username": "Prickly",
+  "email": "prickly@gmail.com",
+  "password": "password123!",
+  "bio": "Frontend developer who loves React and modern web technologies.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.019Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.019Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf738"
+  },
+  "username": "Gerald",
+  "email": "gerald@gmail.com",
+  "password": "password123!",
+  "bio": "Backend engineer specializing in Node.js and database design.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.060Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.060Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf739"
+  },
+  "username": "Alex",
+  "email": "alex@gmail.com",
+  "password": "password123!",
+  "bio": "Mobile app developer with expertise in React Native and Flutter.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.108Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.108Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73a"
+  },
+  "username": "Sarah",
+  "email": "sarah@gmail.com",
+  "password": "password123!",
+  "bio": "UX/UI designer focused on creating intuitive user experiences.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.147Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.147Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73b"
+  },
+  "username": "Mike",
+  "email": "mike@gmail.com",
+  "password": "password123!",
+  "bio": "DevOps engineer passionate about CI/CD and cloud infrastructure.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.186Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.186Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73c"
+  },
+  "username": "Emma",
+  "email": "emma@gmail.com",
+  "password": "password123!",
+  "bio": "Data scientist specializing in machine learning and analytics.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.227Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.227Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73d"
+  },
+  "username": "John",
+  "email": "john@gmail.com",
+  "password": "password123!",
+  "bio": "Security specialist with focus on web application security.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.268Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.268Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73e"
+  },
+  "username": "Lisa",
+  "email": "lisa@gmail.com",
+  "password": "password123!",
+  "bio": "Project manager with a technical background in software development.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.308Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.308Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903ca67c6a2b6fe663cf73f"
+  },
+  "username": "David",
+  "email": "david@gmail.com",
+  "password": "password123!",
+  "bio": "Game developer creating immersive experiences with Unity and C#.",
+  "profile_picture": "/assets/images/profilePlaceholder.png",
+  "created_at": {
+    "$date": "2025-10-30T20:28:23.406Z"
+  },
+  "updated_at": {
+    "$date": "2025-10-30T20:28:23.406Z"
+  }
+}]
